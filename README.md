@@ -6,7 +6,7 @@ This is a simple personal project used for my self-study of model evaluation. I 
 
 Blog post about this work: [here](https://francisca.cr/writing/my-inspect-project/)
 
-**Part 2: [secret-recipe-mcp](https://github.com/franciscaconcha/secret-recipe-mcp)
+**Part 2: [secret-recipe-mcp](https://github.com/franciscaconcha/secret-recipe-mcp)**
 
 ### Threat model
 
